@@ -1,0 +1,21 @@
+channel,family,units_fcst,price_fcst,rebate_fcst,cost_fcst,units_act,price_act,rebate_act,cost_act
+DACH distributors,Digital multimeters,4592,417.41,0.04,193.14,5235,425.76,0.06,193.14
+DACH distributors,Clamp meters,3440,296.98,0.04,153.36,3922,302.92,0.06,153.36
+DACH distributors,Thermal cameras,479,2572.11,0.04,1374.06,393,2623.55,0.06,1429.02
+DACH distributors,Insulation testers,723,1389.36,0.04,690.69,723,1417.15,0.06,690.69
+DACH distributors,Calibration services,1997,367.35,0.04,120.03,1997,374.7,0.06,120.03
+France distributors,Digital multimeters,3234,419.89,0.035,193.34,3687,428.29,0.035,193.34
+France distributors,Clamp meters,2664,309.79,0.035,147.44,3037,315.99,0.035,147.44
+France distributors,Thermal cameras,354,2539.56,0.035,1313.06,290,2590.35,0.035,1365.58
+France distributors,Insulation testers,472,1407.8,0.035,698.58,472,1435.96,0.035,698.58
+France distributors,Calibration services,1625,371.55,0.035,120.1,1625,378.98,0.035,120.1
+Benelux distributors,Digital multimeters,2239,401.04,0.03,184.43,2552,409.06,0.03,184.43
+Benelux distributors,Clamp meters,1708,304.27,0.03,147.31,1947,310.36,0.03,147.31
+Benelux distributors,Thermal cameras,259,2444.58,0.03,1376.73,259,2493.47,0.03,1431.8
+Benelux distributors,Insulation testers,339,1386.28,0.03,715.97,339,1414.01,0.03,715.97
+Benelux distributors,Calibration services,1052,376.52,0.03,121.01,1368,384.05,0.03,121.01
+MEA distributors,Digital multimeters,2013,397.11,0.025,190.47,2295,405.05,0.025,190.47
+MEA distributors,Clamp meters,1562,307.61,0.025,148.75,1781,313.76,0.025,148.75
+MEA distributors,Thermal cameras,232,2453.24,0.025,1340.9,232,2502.3,0.025,1394.54
+MEA distributors,Insulation testers,301,1376.07,0.025,713.29,301,1403.59,0.025,713.29
+MEA distributors,Calibration services,878,379.52,0.025,120.65,878,387.11,0.025,120.65
